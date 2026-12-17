@@ -4,7 +4,9 @@
   "description": "Projeto do curso introdutório ao Nod.js da Alura: Node.js: criando uma API Rest com Express e MongoDB",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+
   },
   "repository": {
     "type": "git",
@@ -17,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/AlanMoonArt/api-rest-com-express-e-mongodb/issues"
   },
-  "homepage": "https://github.com/AlanMoonArt/api-rest-com-express-e-mongodb#readme"
+  "homepage": "https://github.com/AlanMoonArt/api-rest-com-express-e-mongodb#readme",
+  "dependencies": {
+    "nodemon": "^3.0.1"
+  }
 }
