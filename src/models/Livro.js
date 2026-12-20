@@ -1,0 +1,14 @@
+import mongoose from "mongoose";
+
+const livroSchema = new mongoose.Schema({
+  id: { type: mongoose.Schema.Types.ObjectId },
+  titulo: { type: String, required: true },
+  editora: { type: String, required: true},
+  preco: { type: Number },
+  paginas: { type: Number }
+}, { versionKey: false });
+
+// coleção e propriedades do schema
+const livro = mongoose.model("livros", livroSchema);
+
+export default livro;
